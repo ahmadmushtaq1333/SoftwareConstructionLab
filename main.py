@@ -4,3 +4,11 @@ def greet(name):
 
 
 print(greet("Muhammad Ahmad Mushtaq"))
+
+
+# Version 2: Added simple addition function
+def add(a, b):
+    return a + b
+
+
+print("2 + 3 =", add(2, 3))
