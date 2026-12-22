@@ -12,3 +12,11 @@ def add(a, b):
 
 
 print("2 + 3 =", add(2, 3))
+
+
+# Added on 'feature' branch: check if a number is even
+def is_even(n):
+    return n % 2 == 0
+
+
+print("Is 10 even?", is_even(10))
