@@ -20,3 +20,11 @@ def is_even(n):
 
 
 print("Is 10 even?", is_even(10))
+
+
+# Added on 'feature-multiply' branch: simple multiplication
+def multiply(a, b):
+    return a * b
+
+
+print("3 * 4 =", multiply(3, 4))
